@@ -1,39 +1,39 @@
 # Applied AI Solutions for Business and Technology<br>
 ## Kiran Niddana<br>
-*CIS 5523 – Applied AI for Business Learning Portfolio – Hands-On Projects*<br>
+*From raw data to real decisions: a hands-on machine learning portfolio for CIS 5523*<br>
 
 ---
 
 ## Reflection Section<br>
 
 ### What I Learned Across All Modules<br>
-This course took me through the complete machine learning workflow, from framing a business problem to evaluating a trained model.<br>
-I began with a review of core ML concepts: supervised and unsupervised learning, training and test sets, overfitting and underfitting, and the bias–variance trade-off.<br>
-I then applied these ideas to classification on the MNIST dataset, where I learned that accuracy alone can be misleading and that precision, recall, F1-score, confusion matrices and ROC curves give a fuller picture.<br>
-Support Vector Machines showed me how margin maximization, kernels and feature scaling affect model performance.<br>
-Decision Trees taught me how interpretable models are built, how regularization parameters such as max_depth control overfitting, and why trees are sensitive to small changes in the data.<br>
-Dimensionality Reduction (PCA and related techniques) showed me how to compress high-dimensional data, keep most of the explained variance and speed up training.<br>
-With Artificial Neural Networks I built and trained deep learning models in Keras/TensorFlow, choosing layers, activation functions, optimizers and callbacks.<br>
-Finally, Natural Language Processing introduced me to text preprocessing, tokenization and sequence models for working with unstructured text.<br>
+Over eight modules, this course turned machine learning from a buzzword into a toolkit I can actually use.<br>
+It started with the foundations: how machines learn from examples, why a model that memorizes its training data fails on new data, and how to strike a balance between bias and variance.<br>
+The MNIST classification project was my first big lesson in humility: a model can look 90% accurate and still be wrong in the ways that matter, which is why I now reach for confusion matrices, precision, recall and ROC curves before celebrating a score.<br>
+Support Vector Machines showed me the elegance of drawing the widest possible boundary between classes, and how kernels let a simple idea handle complex, non-linear data.<br>
+Decision Trees revealed the value of a model you can explain to a manager in one picture, along with the discipline needed to keep a tree from growing wild and overfitting.<br>
+Dimensionality Reduction taught me that less can be more: with PCA I compressed hundreds of features into a handful while keeping most of the information.<br>
+Artificial Neural Networks were where everything came together, as I designed, trained and fine-tuned deep learning models in Keras and TensorFlow.<br>
+Natural Language Processing closed the journey by teaching computers to make sense of human language, from cleaning and tokenizing text to modeling sequences of words.<br>
 
 ### Skills I Developed<br>
-- **Data preprocessing:** cleaning data, handling missing values, feature scaling and building train/test splits<br>
-- **Model building:** Logistic Regression, SGD, SVM, Decision Trees, Random Forests, PCA and neural networks<br>
-- **Model tuning:** cross-validation, GridSearchCV and hyperparameter optimization<br>
-- **Model evaluation:** confusion matrices, precision/recall, F1-score, ROC/AUC and learning curves<br>
-- **Visualization:** communicating results with Matplotlib plots, decision boundaries and explained-variance charts<br>
-- **Tools:** Python, NumPy, Pandas, Scikit-Learn, TensorFlow/Keras, Google Colab, Google Drive and GitHub<br>
+- **Preparing data:** cleaning messy datasets, filling gaps, scaling features and setting up fair train/test splits<br>
+- **Building models:** Logistic Regression, SGD, SVMs, Decision Trees, Random Forests, PCA and deep neural networks<br>
+- **Fine-tuning:** cross-validation, grid search and hyperparameter experiments to squeeze out better performance<br>
+- **Measuring success:** confusion matrices, precision/recall trade-offs, F1-scores, ROC/AUC and learning curves<br>
+- **Telling the story:** turning results into clear charts, decision-boundary plots and variance graphs with Matplotlib<br>
+- **Working toolkit:** Python, NumPy, Pandas, Scikit-Learn, TensorFlow/Keras, Google Colab, Google Drive and GitHub<br>
 
 ### How These Projects Prepare Me for Real-World ML Tasks<br>
-Each project followed the same steps a data professional uses in industry: understand the problem, prepare the data, select and train a model, tune it, and explain the results.<br>
-I learned to choose an algorithm based on the business need, for example an interpretable Decision Tree when stakeholders must understand a decision, or a neural network when accuracy on complex data matters most.<br>
-Working in Google Colab and publishing my work on GitHub gave me practice with reproducible, shareable notebooks and version control, which employers expect.<br>
-These projects have given me a practical foundation for turning data into business insight and for continuing into more advanced AI work.<br>
+Every project mirrored the life cycle of a real industry assignment: define the question, wrangle the data, pick and train a model, tune it, and explain what the results mean.<br>
+I now think about algorithms the way a business does, asking whether stakeholders need a transparent answer they can trust, like a Decision Tree, or raw predictive power on complex data, like a neural network.<br>
+Publishing my notebooks through Google Colab, Google Drive and GitHub built habits of reproducibility, version control and sharing that real teams depend on.<br>
+I leave this course ready to turn data into decisions and eager to keep building on this foundation.<br>
 
 ---
 
 ## AI Statement<br>
-I used Generative AI tools as a learning assistant during this course. I used them to explain machine learning concepts in plain language, to help interpret error messages while debugging Python code, and to suggest ways to improve the structure and wording of my written explanations and of this portfolio. I reviewed, tested and edited all AI-assisted content myself, and I made sure I understood every piece of code and every result before including it. The analysis, model choices and conclusions in these projects are my own, and I used AI in line with the course's academic integrity guidelines.<br>
+Throughout this course, I treated Generative AI as a study partner rather than a shortcut. It helped me unpack difficult machine learning concepts in simpler terms, make sense of confusing Python error messages while debugging, and polish the organization and wording of my explanations and this portfolio. Every suggestion was reviewed, tested and reworked by me, and nothing went into my projects until I understood the code and the results behind it. The analysis, the modeling decisions and the conclusions are my own, and my use of AI followed the course's academic integrity expectations.<br>
 
 ---
 
